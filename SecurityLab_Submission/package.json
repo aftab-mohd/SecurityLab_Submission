@@ -1,0 +1,13 @@
+{
+  "name": "securitylab_submission",
+  "version": "1.0.0",
+  "main": "system_test.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node system_test.js",
+    "dev": "nodemon system_test.js"
+  },
+  "author": "Aftab",
+  "license": "ISC",
+  "description": "Project title: \"Security Lab Setup\"\r Description: \"This project contains my setup files for the Security Lab theme, including learning goals, Git basics explanations, knowledge log, and a system test script.\"\r Instructions: \"To run the system test: node system_test.js\"\r Your GitHub repository link:"
+}
